@@ -1003,9 +1003,9 @@ function fotoURL(id, n){ return /^https?:\/\//i.test(n) ? n : FOTO_BASE + id + "
 
 /* Estoque ao vivo (n8n → Redis → webhook), mesmo padrão da Machado.
    Enquanto estiver vazio, o site usa o estoque embutido abaixo.
-   Ex.: "https://apin8n.lv-mktdeconversa.com/webhook/estoque-elite"
+   Ex.: "https://n8n.leadvox.com.br/webhook/estoque-elite"
    Resposta esperada: { ok:true, veiculos:[ {id,b,m,v,y,ys,km,cam,comb,cor,p,t,f,g:[...],op:[...],fx:{}} ] } */
-var ESTOQUE_API = "https://apin8n.lv-mktdeconversa.com/webhook/estoque-elite";
+var ESTOQUE_API = "https://n8n.leadvox.com.br/webhook/estoque-elite";
 
 /* ============================================================
    ESTOQUE EMBUTIDO — b=marca m=modelo v=versão y=ano ys=ano(num)
